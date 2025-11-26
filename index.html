@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gacoan Website</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts Poppins -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap');
+      body {
+        font-family: 'Poppins', sans-serif;
+        scroll-behavior: smooth;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      section {
+        min-height: 100vh;
+      }
+    </style>
+</head>
+<body class="font-['Poppins']">
+
+    <!-- Navbar -->
+    <nav class="bg-red-600 shadow-lg sticky top-0 z-50">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <div class="flex-shrink-0">
+            <a href="#" class="text-white text-3xl font-bold font-['Poppins']">GACOAN</a>
+          </div>
+
+          <!-- Desktop Menu -->
+          <div class="hidden md:flex space-x-8 text-lg font-medium">
+            <a href="#home" class="text-white hover:text-red-200 transition-colors duration-200">Home</a>
+            <a href="#menu" class="text-white hover:text-red-200 transition-colors duration-200">Menu</a>
+            <a href="#about" class="text-white hover:text-red-200 transition-colors duration-200">Tentang Kami</a>
+            <a href="#contact" class="text-white hover:text-red-200 transition-colors duration-200">Kontak</a>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <div class="md:hidden">
+            <button id="mobile-menu-button" class="text-white hover:text-red-200 focus:outline-none focus:text-red-200">
+              <svg id="menu-icon-closed" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-4 6h4" />
+              </svg>
+              <svg id="menu-icon-open" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="md:hidden hidden">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+          <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-red-700">Home</a>
+          <a href="#menu" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-red-700">Menu</a>
+          <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-red-700">Tentang Kami</a>
+          <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-red-700">Kontak</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="bg-gray-100 flex items-center justify-center min-h-screen py-20 px-4">
+      <div class="text-center">
+        <h1 class="text-5xl md:text-6xl font-extrabold text-red-700 tracking-wide mb-4">
+          <span class="bg-yellow-300 px-4 py-2 rounded-full shadow-lg inline-block transform -rotate-2">
+            Nikmati
+          </span>
+          <br>
+          Sensasi Pedas Gacoan!
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-800 mb-8 max-w-2xl mx-auto">
+          Mie pedas legendaris, dimsum lezat, dan minuman segar yang siap bikin ketagihan.
+        </p>
+        <a href="#menu" class="bg-red-600 text-white font-bold py-3 px-8 rounded-full text-lg shadow-lg hover:bg-red-700 transition duration-300 transform hover:scale-105">
+          Lihat Menu
+        </a>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="bg-white py-20 px-4">
+      <div class="container mx-auto">
+        <h2 class="text-4xl font-extrabold text-center text-gray-800 mb-12">Menu Kami</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Menu Item 1 -->
+          <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+            <img src="https://placehold.co/400x300/ff7e5f/000000?text=Mie+Gacoan" alt="Mie Gacoan" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-bold text-gray-800 mb-2">Mie Gacoan</h3>
+              <p class="text-gray-600 mb-4">Mie pedas dengan bumbu spesial dan topping ayam cincang.</p>
+              <span class="text-xl font-semibold text-red-600">Rp 12.000</span>
+            </div>
+          </div>
+          <!-- Menu Item 2 -->
+          <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+            <img src="https://placehold.co/400x300/ffaf69/000000?text=Mie+Hompimpa" alt="Mie Hompimpa" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-bold text-gray-800 mb-2">Mie Hompimpa</h3>
+              <p class="text-gray-600 mb-4">Mie asin gurih tanpa rasa pedas, cocok untuk yang tidak suka pedas.</p>
+              <span class="text-xl font-semibold text-red-600">Rp 10.000</span>
+            </div>
+          </div>
+          <!-- Menu Item 3 -->
+          <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+            <img src="https://placehold.co/400x300/fec85a/000000?text=Mie+Suit" alt="Mie Suit" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-bold text-gray-800 mb-2">Mie Suit</h3>
+              <p class="text-gray-600 mb-4">Mie pedas manis dengan perpaduan saus istimewa.</p>
+              <span class="text-xl font-semibold text-red-600">Rp 12.000</span>
+            </div>
+          </div>
+          <!-- Menu Item 4 -->
+          <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+            <img src="https://placehold.co/400x300/fe9e72/000000?text=Dimsum" alt="Dimsum Udang Keju" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-bold text-gray-800 mb-2">Dimsum Udang Keju</h3>
+              <p class="text-gray-600 mb-4">Dimsum berisi udang dan keju yang lumer di mulut.</p>
+              <span class="text-xl font-semibold text-red-600">Rp 8.000</span>
+            </div>
+          </div>
+          <!-- Menu Item 5 -->
+          <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+            <img src="https://placehold.co/400x300/9eebcf/000000?text=Es+Gobak+Sodor" alt="Es Gobak Sodor" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-bold text-gray-800 mb-2">Es Gobak Sodor</h3>
+              <p class="text-gray-600 mb-4">Minuman segar dengan campuran buah-buahan dan jelly.</p>
+              <span class="text-xl font-semibold text-red-600">Rp 10.000</span>
+            </div>
+          </div>
+          <!-- Menu Item 6 -->
+          <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+            <img src="https://placehold.co/400x300/87d3e0/000000?text=Es+Sluku+Bathok" alt="Es Sluku Bathok" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-bold text-gray-800 mb-2">Es Sluku Bathok</h3>
+              <p class="text-gray-600 mb-4">Es alpukat khas Gacoan dengan taburan cokelat.</p>
+              <span class="text-xl font-semibold text-red-600">Rp 12.000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-gray-100 py-20 px-4">
+      <div class="container mx-auto">
+        <h2 class="text-4xl font-extrabold text-center text-gray-800 mb-12">Tentang Kami</h2>
+        <div class="max-w-3xl mx-auto text-lg text-gray-700 space-y-6 text-center">
+          <p>
+            Mie Gacoan adalah restoran mie pedas No. 1 di Indonesia yang menjadi
+            bagian dari PT Pesta Pora Abadi. Berdiri sejak tahun 2016, "Mie Gacoan"
+            kini telah tumbuh menjadi merek F&B paling terkemuka di Indonesia.
+          </p>
+          <p>
+            Nama "Gacoan" sendiri diambil dari kata "Gaco" yang artinya jagoan,
+            atau andalan. Kami bertekad untuk menyajikan pengalaman kuliner
+            yang tak terlupakan bagi para pelanggan kami.
+          </p>
+          <p>
+            Dengan puluhan cabang di seluruh Indonesia, kami terus berupaya
+            menghadirkan cita rasa yang konsisten dan pelayanan terbaik untuk
+            menjadi andalan Anda dalam menikmati mie pedas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-white py-20 px-4">
+      <div class="container mx-auto">
+        <h2 class="text-4xl font-extrabold text-center text-gray-800 mb-12">Hubungi Kami</h2>
+        <div class="max-w-xl mx-auto">
+          <form class="bg-gray-50 p-8 rounded-lg shadow-lg space-y-6">
+            <div>
+              <label for="name" class="block text-gray-700 font-medium mb-2">Nama Lengkap</label>
+              <input type="text" id="name" class="w-full p-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-500" />
+            </div>
+            <div>
+              <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+              <input type="email" id="email" class="w-full p-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-500" />
+            </div>
+            <div>
+              <label for="message" class="block text-gray-700 font-medium mb-2">Pesan</label>
+              <textarea id="message" rows="4" class="w-full p-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-500"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-red-600 text-white font-bold py-3 rounded-md shadow-lg hover:bg-red-700 transition duration-300">
+              Kirim Pesan
+            </button>
+          </form>
+          <div class="text-center mt-12 text-gray-600">
+            <p class="text-lg font-semibold">Alamat Kantor Pusat</p>
+            <p>Jl. Raya Bintaro No. 101, Jakarta Selatan</p>
+            <p class="mt-4 text-lg font-semibold">Telepon</p>
+            <p>+62 21 1234 5678</p>
+            <p class="mt-4 text-lg font-semibold">Email</p>
+            <p>info@gacoan.co.id</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JavaScript for Mobile Menu and Smooth Scrolling -->
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closedIcon = document.getElementById('menu-icon-closed');
+        const openIcon = document.getElementById('menu-icon-open');
+
+        // Toggle mobile menu
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            closedIcon.classList.toggle('hidden');
+            openIcon.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                closedIcon.classList.remove('hidden');
+                openIcon.classList.add('hidden');
+            });
+        });
+
+        // Smooth scroll for all links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 64, // Adjusted for fixed navbar
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

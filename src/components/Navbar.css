@@ -1,0 +1,48 @@
+/* Gaya dasar untuk body untuk menghindari margin default */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Gaya utama untuk navigasi bar */
+.navbar {
+    display: flex; /* Menggunakan flexbox untuk penataan elemen */
+    justify-content: space-between; /* Menyebarkan elemen secara merata */
+    align-items: center; /* Mengatur vertikal alignment di tengah */
+    background-color: #c60e0e; /* Warna latar belakang */
+    color: white; /* Warna teks yang kontras dengan latar belakang */
+    padding: 15px 20px; /* Padding atas-bawah dan kanan-kiri */
+    box-shadow: 0 2px 5px rgba(123, 4, 4, 0.2); /* Efek bayangan */
+}
+
+/* Gaya untuk logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Gaya untuk daftar tautan navigasi */
+.nav-links {
+    list-style: none; /* Menghilangkan bullet point */
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+/* Gaya untuk setiap item daftar (li) */
+.nav-links li {
+    margin-left: 20px; /* Jarak antar item */
+}
+
+/* Gaya untuk tautan (a) di dalam daftar */
+.nav-links a {
+    color: white; /* Warna tautan yang kontras */
+    text-decoration: none; /* Menghilangkan garis bawah */
+    font-size: 16px;
+    transition: color 0.3s ease; /* Transisi halus saat di-hover */
+}
+
+/* Efek saat tautan di-hover */
+.nav-links a:hover {
+    color: #f0c400; /* Warna kuning saat di-hover */
+}
